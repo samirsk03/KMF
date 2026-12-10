@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<link rel="icon" type="image/png" href="/favicon.png"/>
+<link rel="apple-touch-icon" href="/favicon.png"/>
+<!-- ═══ SEO [EDITABLE] ═══ -->
+<title>KMF Strategic Ventures – Premium Land &amp; Real Estate in Raigad, Konkan &amp; Mumbai–Pune Corridor</title>
+<meta name="description" content="KMF Strategic Ventures develops and markets premium land parcels, villa projects, bungalow communities and investment properties across Raigad, Konkan and the Mumbai–Pune corridor."/>
+<script>document.documentElement.classList.add('js')</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+:root{
+  /* luxury palette: midnight navy · champagne gold · warm ivory */
+  --ink:#070d1a;--navy:#0d192e;--navy2:#14264a;--navy3:#1b3160;
+  --gold:#c8a45e;--gold-lt:#e6cd96;--gold-dk:#9d7b3c;
+  --ivory:#f3ede1;--sand:#e9e0cd;--paper:#faf6ee;
+  --teal:#4a9a92;--blue:#5b8bc4;--green:#68a07c;
+  --txt:#14213a;--muted:#525d72;--gold-ink:#7d5f27;
+  --on-dark:rgba(240,232,215,.80);--on-dark-2:rgba(240,232,215,.58);
+  --line:rgba(157,123,60,.28);--line-d:rgba(200,164,94,.22);
+  --serif:'Playfair Display',Georgia,serif;--sans:'Jost',sans-serif;
+  --ease:cubic-bezier(.25,.46,.45,.94);
+  --shadow:0 18px 50px rgba(7,13,26,.16);
+}
+body{font-family:var(--sans);background:var(--ivory);color:var(--txt);overflow-x:hidden;line-height:1.5}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+ul{list-style:none}
+.container{width:90%;max-width:1220px;margin:auto}
+
+/* ── TOP BAR ── */
+.topbar{background:var(--ink);color:var(--on-dark);font-size:12.5px;letter-spacing:.3px;border-bottom:1px solid var(--line-d)}
+.topbar-in{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:9px 0;flex-wrap:wrap}
+.topbar a{transition:color .2s}.topbar a:hover{color:var(--gold-lt)}
+.topbar-l,.topbar-r{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+
+/* ── NAVBAR ── */
+.navbar{position:sticky;top:0;z-index:1000;background:rgba(7,13,26,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line-d);transition:box-shadow .3s,background .3s}
+.navbar.scrolled{background:rgba(7,13,26,.96);box-shadow:0 10px 36px rgba(0,0,0,.35)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:80px}
+.logo{display:flex;align-items:center}
+.logo-img{height:60px;width:auto;display:block}
+.logo-img-f{height:104px}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{font-size:12.5px;font-weight:500;color:var(--on-dark);letter-spacing:1.4px;text-transform:uppercase;position:relative;padding:6px 0;transition:color .25s}
+.nav-links a:hover{color:var(--gold-lt)}
+.nav-links a:not(.btn)::after{content:'';position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold);transition:width .35s}
+.nav-links a:not(.btn):hover::after{width:100%}
+.btn{display:inline-block;padding:14px 30px;border-radius:4px;font-family:var(--sans);font-size:12.5px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;cursor:pointer;border:1px solid transparent;transition:.35s var(--ease);text-align:center}
+.btn-gold{background:linear-gradient(135deg,var(--gold-dk),var(--gold) 45%,var(--gold-lt));color:#0b1424;box-shadow:0 10px 28px rgba(200,164,94,.28)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(200,164,94,.42)}
+.btn-navy{background:var(--navy);color:var(--gold-lt);border-color:var(--navy)}
+.btn-navy:hover{background:var(--navy2);transform:translateY(-3px)}
+.btn-line{border-color:var(--gold);color:var(--gold-lt);background:transparent}
+.btn-line:hover{background:var(--gold);color:#0b1424;transform:translateY(-3px)}
+.btn-wa{background:#25D366;color:#fff}.btn-wa:hover{opacity:.9;transform:translateY(-3px)}
+.burger{display:none;background:none;border:none;font-size:28px;color:var(--gold-lt);cursor:pointer}
+
+/* ── HERO ── */
+.hero{position:relative;padding:100px 0 170px;overflow:hidden;background:var(--ink)}
+.slides{position:absolute;inset:0}
+.slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;animation:fade 21s infinite}
+.slide:nth-child(2){animation-delay:7s}.slide:nth-child(3){animation-delay:14s}
+@keyframes fade{0%{opacity:0;transform:scale(1.05)}7%{opacity:1}33%{opacity:1}40%{opacity:0;transform:scale(1.13)}100%{opacity:0}}
+.hero::before{content:'';position:absolute;inset:0;z-index:1;background:
+  linear-gradient(100deg,rgba(7,13,26,.95) 0%,rgba(7,13,26,.84) 40%,rgba(7,13,26,.5) 75%,rgba(7,13,26,.32) 100%),
+  linear-gradient(to top,rgba(7,13,26,.85),transparent 45%)}
+.hero::after{content:'';position:absolute;z-index:1;width:620px;height:620px;right:-160px;top:-200px;border-radius:50%;background:radial-gradient(circle,rgba(200,164,94,.16),transparent 68%)}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;background:rgba(200,164,94,.10);border:1px solid rgba(200,164,94,.4);color:var(--gold-lt);padding:9px 20px;border-radius:30px;font-size:11px;letter-spacing:2.8px;text-transform:uppercase;font-weight:500;margin-bottom:26px;backdrop-filter:blur(6px)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.75)}}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes shine{to{background-position:220% center}}
+.hero h1{font-family:var(--serif);font-size:68px;line-height:1.07;font-weight:500;color:var(--ivory);margin-bottom:22px;animation:up .9s var(--ease) both}
+.hero h1 em{font-style:italic;display:block;color:var(--gold-lt);background:linear-gradient(90deg,#e6cd96,#c8a45e,#f3e2b6,#c8a45e,#e6cd96);background-size:220% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 9s linear infinite}
+.hero p.lead{font-size:18px;color:var(--on-dark);max-width:560px;line-height:1.8;margin-bottom:36px;font-weight:300;animation:up .9s .15s var(--ease) both}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:36px;animation:up .9s .25s var(--ease) both}
+.hero-trust{display:flex;gap:28px;flex-wrap:wrap;font-size:13px;color:var(--on-dark-2);animation:up .9s .35s var(--ease) both}
+.hero-trust span{display:flex;align-items:center;gap:9px;letter-spacing:.4px}
+.hero-trust span::before{content:'';width:7px;height:7px;transform:rotate(45deg);background:var(--gold)}
+
+/* quick-pick glass panel */
+.pick{background:rgba(13,25,46,.58);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-radius:16px;padding:30px 26px;border:1px solid rgba(200,164,94,.32);box-shadow:0 30px 80px rgba(0,0,0,.45);animation:up .9s .3s var(--ease) both}
+.pick h3{font-family:var(--serif);font-size:24px;font-weight:500;color:var(--ivory);margin-bottom:4px}
+.pick>p{font-size:13px;color:var(--on-dark-2);margin-bottom:20px}
+.pick-item{display:flex;align-items:center;gap:16px;padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.09);margin-bottom:12px;background:rgba(255,255,255,.04);transition:.35s var(--ease)}
+.pick-item:last-child{margin-bottom:0}
+.pick-item:hover{transform:translateX(6px);border-color:var(--c);background:rgba(255,255,255,.08)}
+.pick-ic{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--c),rgba(0,0,0,.25));display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.pick-item b{display:block;font-size:15.5px;color:var(--ivory);font-weight:500;letter-spacing:.3px}
+.pick-item small{font-size:12px;color:var(--on-dark-2)}
+.pick-arrow{margin-left:auto;font-size:20px;color:var(--gold);transition:.3s}
+.pick-item:hover .pick-arrow{transform:translateX(5px)}
+
+/* ── STATS ── */
+.stats-wrap{position:relative;z-index:5;margin-top:-88px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);background:linear-gradient(135deg,#13234a,#0d192e);border:1px solid rgba(200,164,94,.3);border-radius:16px;box-shadow:0 30px 70px rgba(7,13,26,.45);overflow:hidden}
+.stat{padding:36px 22px;text-align:center;border-right:1px solid rgba(200,164,94,.16);transition:.4s}
+.stat:last-child{border-right:none}
+.stat:hover{background:rgba(200,164,94,.07)}
+.stat strong{display:block;font-family:var(--serif);font-size:46px;font-weight:500;color:var(--gold-lt);line-height:1}
+.stat span{font-size:12.5px;color:var(--on-dark-2);letter-spacing:.5px;display:block;margin-top:10px}
+
+/* ── MARQUEE ── */
+.marquee{margin-top:72px;background:var(--ink);border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d);overflow:hidden;padding:18px 0}
+.marquee-track{display:flex;gap:46px;width:max-content;animation:scroll 38s linear infinite;font-family:var(--serif);font-size:19px;font-style:italic;color:var(--gold-lt);white-space:nowrap}
+.marquee-track span{display:flex;align-items:center;gap:46px}
+.marquee-track span::after{content:'◆';color:var(--gold-dk);font-size:9px;font-style:normal}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ── SECTIONS ── */
+section{padding:106px 0}
+.tag{display:inline-flex;align-items:center;gap:12px;font-size:11px;letter-spacing:3.4px;text-transform:uppercase;color:var(--gold-ink);font-weight:600;margin-bottom:14px}
+.tag::before{content:'';width:28px;height:1px;background:var(--gold-ink)}
+.head{text-align:center;max-width:720px;margin:0 auto 62px}
+.head .tag{justify-content:center}
+.head h2{font-family:var(--serif);font-size:44px;line-height:1.16;color:var(--navy);margin-bottom:14px;font-weight:500}
+.head p{color:var(--muted);font-size:16.5px;line-height:1.8;font-weight:300}
+.bar{width:60px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:20px auto 0}
+.bg-sand{background:var(--sand)}
+.dark{background:radial-gradient(1100px 500px at 85% -10%,rgba(27,49,96,.55),transparent 60%),var(--navy);color:var(--on-dark)}
+.dark-ink{background:radial-gradient(900px 480px at 10% 110%,rgba(27,49,96,.45),transparent 60%),var(--ink);color:var(--on-dark)}
+.dark .tag,.dark-ink .tag{color:var(--gold-lt)}
+.dark .tag::before,.dark-ink .tag::before{background:var(--gold)}
+.dark .head h2,.dark-ink .head h2{color:var(--ivory)}
+.dark .head p,.dark-ink .head p{color:var(--on-dark-2)}
+
+/* ── ABOUT ── */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:84px;align-items:center}
+.about-imgs{position:relative;height:540px}
+.about-imgs::before{content:'';position:absolute;left:-18px;top:-18px;width:62%;height:62%;border:1px solid var(--gold);border-radius:16px}
+.about-imgs .a1{position:absolute;left:0;top:0;width:76%;height:440px;object-fit:cover;border-radius:16px;box-shadow:var(--shadow);background:var(--navy2)}
+.about-imgs .a2{position:absolute;right:0;bottom:0;width:52%;height:290px;object-fit:cover;border-radius:16px;border:8px solid var(--ivory);box-shadow:var(--shadow);background:var(--navy2)}
+.about-badge{position:absolute;left:-14px;bottom:54px;background:linear-gradient(135deg,var(--navy),var(--navy3));color:var(--gold-lt);padding:20px 26px;border-radius:14px;box-shadow:0 18px 40px rgba(7,13,26,.4);z-index:2;border:1px solid rgba(200,164,94,.4)}
+.about-badge b{display:block;font-family:var(--serif);font-size:32px;line-height:1;font-weight:500}
+.about-badge span{font-size:11.5px;letter-spacing:1px;color:var(--on-dark)}
+.about-text h2{font-family:var(--serif);font-size:42px;line-height:1.18;color:var(--navy);margin-bottom:22px;font-weight:500}
+.about-text h2 em{color:var(--gold-dk);font-style:italic}
+.about-text p{font-size:15.5px;color:#4b566b;line-height:1.9;margin-bottom:16px;font-weight:300}
+.ticks{display:grid;grid-template-columns:1fr 1fr;gap:14px 22px;margin-top:24px}
+.ticks li{display:flex;gap:11px;align-items:center;font-size:14px;font-weight:500;color:var(--navy)}
+.ticks li::before{content:'';width:8px;height:8px;transform:rotate(45deg);background:var(--gold);flex-shrink:0}
+
+/* ── PROJECTS ── */
+.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.proj{background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));border-radius:18px;overflow:hidden;border:1px solid rgba(200,164,94,.24);transition:.5s var(--ease);display:flex;flex-direction:column;box-shadow:0 20px 50px rgba(0,0,0,.28)}
+.proj:hover{transform:translateY(-12px);border-color:rgba(200,164,94,.6);box-shadow:0 36px 80px rgba(0,0,0,.5)}
+.proj-img{position:relative;height:250px;overflow:hidden;background:var(--navy2)}
+.proj-img::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(13,25,46,.75),transparent 55%)}
+.proj-img img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.proj:hover .proj-img img{transform:scale(1.1)}
+.proj-chip{position:absolute;left:18px;top:18px;z-index:2;background:rgba(7,13,26,.6);backdrop-filter:blur(10px);color:var(--gold-lt);border:1px solid rgba(200,164,94,.5);font-size:10.5px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:7px 15px;border-radius:30px}
+.proj-body{padding:28px 26px 26px;display:flex;flex-direction:column;flex:1}
+.proj-loc{font-size:12.5px;color:var(--c);font-weight:500;margin-bottom:9px;letter-spacing:.3px;filter:brightness(1.25)}
+.proj h3{font-family:var(--serif);font-size:29px;color:var(--ivory);line-height:1.15;margin-bottom:11px;font-weight:500}
+.proj p{font-size:14px;color:var(--on-dark-2);line-height:1.75;margin-bottom:22px;font-weight:300}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;border-top:1px solid rgba(200,164,94,.22);border-bottom:1px solid rgba(200,164,94,.22);padding:18px 4px;margin-bottom:24px;text-align:center}
+.facts strong{display:block;font-family:var(--serif);font-size:21px;color:var(--gold-lt);line-height:1.1;font-weight:500}
+.facts span{font-size:10.5px;color:var(--on-dark-2);letter-spacing:.4px}
+.proj-btn{margin-top:auto;display:flex;align-items:center;justify-content:space-between;border:1px solid var(--gold);color:var(--gold-lt);padding:15px 20px;border-radius:8px;font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;transition:.35s}
+.proj-btn i{font-style:normal;font-size:18px;transition:.35s}
+.proj:hover .proj-btn{background:linear-gradient(135deg,var(--gold-dk),var(--gold),var(--gold-lt));color:#0b1424;border-color:transparent}
+.proj:hover .proj-btn i{transform:translateX(6px)}
+
+/* ── EXPERTISE ── */
+.exp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.exp{background:var(--paper);border-radius:14px;padding:32px 28px;display:flex;gap:20px;align-items:flex-start;border:1px solid var(--line);transition:.4s var(--ease);position:relative;overflow:hidden}
+.exp::after{content:'';position:absolute;left:0;bottom:0;height:2px;width:0;background:linear-gradient(90deg,var(--gold-dk),var(--gold-lt));transition:width .5s}
+.exp:hover{transform:translateY(-7px);box-shadow:0 22px 50px rgba(7,13,26,.14);border-color:var(--gold)}
+.exp:hover::after{width:100%}
+.exp-ic{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--navy3));display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0;box-shadow:0 8px 20px rgba(7,13,26,.25)}
+.exp h4{font-family:var(--serif);font-size:21px;color:var(--navy);margin-bottom:6px;font-weight:600}
+.exp p{font-size:13.5px;color:var(--muted);line-height:1.7}
+
+/* ── APPROACH ── */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;position:relative}
+.steps::before{content:'';position:absolute;top:38px;left:12%;right:12%;height:1px;background:repeating-linear-gradient(90deg,var(--gold-dk) 0 8px,transparent 8px 16px)}
+.step{text-align:center;position:relative;padding:0 8px}
+.step-n{width:78px;height:78px;margin:0 auto 22px;border-radius:50%;background:var(--navy);border:1px solid var(--gold);color:var(--gold-lt);font-family:var(--serif);font-size:30px;font-weight:500;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 7px rgba(200,164,94,.10),0 14px 30px rgba(0,0,0,.4);position:relative;z-index:1;transition:.4s}
+.step:hover .step-n{background:linear-gradient(135deg,var(--gold-dk),var(--gold-lt));color:#0b1424;transform:scale(1.08)}
+.step h4{font-family:var(--serif);font-size:21px;color:var(--ivory);margin-bottom:9px;font-weight:500}
+.step p{font-size:13.5px;color:var(--on-dark-2);line-height:1.75;font-weight:300}
+
+/* ── WHY ── */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.why{background:var(--paper);border-radius:16px;padding:42px 32px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:.4s var(--ease);border:1px solid var(--line)}
+.why::before{content:'';position:absolute;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,var(--c),transparent)}
+.why:hover{transform:translateY(-8px)}
+.why-ic{width:62px;height:62px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--navy3));font-size:28px;display:flex;align-items:center;justify-content:center;margin-bottom:22px;box-shadow:0 0 0 5px rgba(200,164,94,.18)}
+.why h3{font-family:var(--serif);font-size:24px;color:var(--navy);margin-bottom:11px;font-weight:600}
+.why p{font-size:14.5px;color:var(--muted);line-height:1.8}
+
+/* ── CONTACT ── */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.md{background:linear-gradient(150deg,var(--navy3),var(--navy));color:var(--ivory);border-radius:20px;padding:46px 40px;border:1px solid rgba(200,164,94,.4);box-shadow:0 34px 80px rgba(0,0,0,.45);position:relative;overflow:hidden}
+.md::after{content:'';position:absolute;right:-70px;top:-70px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(200,164,94,.28),transparent 70%)}
+.md-av{width:86px;height:86px;border-radius:50%;background:linear-gradient(135deg,var(--gold-dk),var(--gold-lt));color:#0b1424;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:32px;font-weight:600;margin-bottom:20px;box-shadow:0 0 0 6px rgba(200,164,94,.18)}
+.md h3{font-family:var(--serif);font-size:32px;margin-bottom:2px;font-weight:500}
+.md .role{color:var(--gold-lt);font-size:12.5px;letter-spacing:2.6px;text-transform:uppercase;font-weight:600;margin-bottom:28px;display:block}
+.md-row{display:flex;align-items:center;gap:15px;padding:16px 0;border-top:1px solid rgba(200,164,94,.2);position:relative;z-index:1}
+.md-row i{font-style:normal;width:44px;height:44px;border-radius:50%;background:rgba(200,164,94,.12);border:1px solid rgba(200,164,94,.3);display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
+.md-row small{display:block;font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:var(--on-dark-2)}
+.md-row a,.md-row span{font-size:15.5px;font-weight:400;line-height:1.5}
+.md-row a:hover{color:var(--gold-lt)}
+.md-btns{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap;position:relative;z-index:1}
+.form{background:var(--paper);color:var(--txt);border-radius:20px;padding:44px 38px;box-shadow:0 34px 80px rgba(0,0,0,.4);border-top:3px solid var(--gold)}
+.form h3{font-family:var(--serif);font-size:29px;color:var(--navy);margin-bottom:4px;font-weight:500}
+.form>p{font-size:13.5px;color:var(--muted);margin-bottom:26px}
+.fg{margin-bottom:14px}
+.fg input,.fg select,.fg textarea{width:100%;padding:15px 16px;border:1px solid #d9cfb8;border-radius:6px;font-family:var(--sans);font-size:14px;color:var(--txt);background:#fffdf8;outline:none;transition:.25s}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--gold-dk);background:#fff;box-shadow:0 0 0 4px rgba(200,164,94,.18)}
+.fg textarea{resize:none}
+.form .btn{width:100%;padding:16px;font-size:12.5px}
+.form small{display:block;text-align:center;font-size:11px;color:#8a8574;margin-top:12px}
+
+/* ── CTA BAND ── */
+.cta{background:linear-gradient(115deg,#a98340,#d3b574 48%,#b2894a);color:#0b1424;padding:84px 0;text-align:center;position:relative;overflow:hidden}
+.cta::before,.cta::after{content:'';position:absolute;border-radius:50%;border:1px solid rgba(7,13,26,.14)}
+.cta::before{width:420px;height:420px;left:-120px;top:-170px}.cta::after{width:320px;height:320px;right:-80px;bottom:-150px}
+.cta .container{position:relative;z-index:1}
+.cta h2{font-family:var(--serif);font-size:42px;line-height:1.2;margin-bottom:14px;font-weight:500;color:#0b1424}
+.cta p{font-size:17px;max-width:620px;margin:0 auto 32px;color:rgba(11,20,36,.78)}
+.cta .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.cta .btn-navy{background:var(--ink);color:var(--gold-lt);border-color:var(--ink)}
+.cta .btn-wa{background:transparent;color:#0b1424;border-color:#0b1424}.cta .btn-wa:hover{background:#0b1424;color:var(--gold-lt)}
+
+/* ── FOOTER ── */
+footer{background:var(--ink);color:var(--on-dark);padding:84px 0 28px;border-top:1px solid var(--line-d)}
+.f-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:48px;padding-bottom:52px;border-bottom:1px solid var(--line-d);margin-bottom:26px}
+.f-about{font-size:13.5px;color:var(--on-dark-2);line-height:1.85;margin:18px 0;max-width:330px;font-weight:300}
+.f-col h5{font-size:12px;letter-spacing:2.6px;text-transform:uppercase;color:var(--gold-lt);margin-bottom:22px;font-weight:600}
+.f-col li{margin-bottom:13px;font-size:14px;color:var(--on-dark-2);line-height:1.6}
+.f-col a:hover{color:var(--gold-lt)}
+.f-disc{font-size:11px;color:rgba(240,232,215,.5);line-height:1.8;margin-bottom:18px}
+.f-bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12px;color:rgba(240,232,215,.55)}
+
+/* ── FLOATING ── */
+.floating{position:fixed;right:22px;bottom:28px;display:flex;flex-direction:column;gap:12px;z-index:999}
+.fb{width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;color:#fff;box-shadow:0 12px 32px rgba(0,0,0,.4);position:relative;transition:transform .25s}
+.fb:hover{transform:scale(1.12)}
+.fb-wa{background:#25D366}.fb-wa::before{content:'';position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+.fb-call{background:linear-gradient(135deg,var(--gold-dk),var(--gold-lt));color:#0b1424}
+.tip{position:absolute;right:70px;background:var(--ink);color:var(--gold-lt);border:1px solid var(--line-d);font-size:11.5px;font-weight:600;padding:6px 12px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:.2s}
+.fb:hover .tip{opacity:1}
+.mbar{position:fixed;bottom:0;left:0;right:0;display:none;z-index:998;box-shadow:0 -8px 26px rgba(0,0,0,.35)}
+.mbar a{flex:1;padding:15px;text-align:center;font-weight:700;font-size:14px;letter-spacing:.5px}
+.mbar a:first-child{background:linear-gradient(135deg,var(--gold-dk),var(--gold-lt));color:#0b1424}.mbar a:last-child{background:#25D366;color:#fff}
+
+/* ── REVEAL ── */
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1100px){
+  .hero h1{font-size:54px}
+  .proj-grid{grid-template-columns:1fr 1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:1000px){
+  .nav-links{position:absolute;top:80px;left:0;right:0;background:var(--ink);flex-direction:column;align-items:stretch;gap:0;padding:8px 5% 24px;border-bottom:1px solid var(--line-d);box-shadow:0 24px 40px rgba(0,0,0,.4);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:15px 0;border-bottom:1px solid var(--line-d)}
+  .nav-links .btn{margin-top:16px;border:none;text-align:center}
+  .burger{display:block}
+  .hero-in,.about,.contact{grid-template-columns:1fr}
+  .hero{padding:76px 0 140px}
+  .about-imgs{height:480px}
+  .exp-grid,.why-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr;gap:42px 20px}
+  .steps::before{display:none}
+  .mbar{display:flex}
+  .floating{bottom:90px}
+}
+@media(max-width:760px){
+  .topbar-r{display:none}
+  section{padding:80px 0}
+  .hero h1{font-size:42px}
+  .hero p.lead{font-size:16px}
+  .head h2,.about-text h2,.cta h2{font-size:33px}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat{border-bottom:1px solid rgba(200,164,94,.16)}
+  .stat strong{font-size:36px}
+  .proj-grid,.exp-grid,.why-grid,.steps,.f-grid{grid-template-columns:1fr}
+  .ticks{grid-template-columns:1fr}
+  .about-imgs{height:390px}
+  .about-imgs .a1{height:300px}.about-imgs .a2{height:200px}
+  .about-badge{left:0}
+  .form,.md{padding:32px 24px}
+  .logo-img{height:52px}
+}
+@media(max-width:480px){
+  .hero h1{font-size:35px}
+  .btn{padding:14px 22px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .slide:first-child{opacity:1}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ TOP BAR [EDITABLE: contact + address] ═══ -->
+<div class="topbar">
+  <div class="container topbar-in">
+    <div class="topbar-l">
+      <span>📞 <a href="tel:+917875273196">+91 78752 73196</a></span>
+      <span>✉️ <a href="mailto:kushal@kmfstrategicventures.com">kushal@kmfstrategicventures.com</a></span>
+    </div>
+    <div class="topbar-r"><span>📍 Vasant Vastu, Ground Floor, Near Atithi Veg Restaurant, Maharshi Nagar, Pune – 411 037</span></div>
+  </div>
+</div>
+
+<!-- ═══ NAVBAR ═══ -->
+<header class="navbar" id="navbar">
+  <div class="container nav-in">
+    <a href="#home" class="logo" aria-label="KMF Strategic Ventures"><img src="/kmf-logo-gold.png" alt="KMF Strategic Ventures" class="logo-img"/></a>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#approach">Approach</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn btn-gold">Book Site Visit</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ═══ HERO [EDITABLE] ═══ -->
+<section class="hero" id="home">
+  <div class="slides">
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1920&auto=format&fit=crop')"></div>
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=1920&auto=format&fit=crop')"></div>
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1920&auto=format&fit=crop')"></div>
+  </div>
+  <div class="container hero-in">
+    <div>
+      <div class="eyebrow"><span class="dot"></span> Raigad · Konkan · Mumbai–Pune Corridor</div>
+      <h1>Strategic Assets.<em>Sustainable Value.</em></h1>
+      <p class="lead">KMF Strategic Ventures develops and markets premium land parcels, villa projects, bungalow communities and investment properties near beaches, ports and protected nature.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-gold">Explore Our Projects</a>
+        <a href="#contact" class="btn btn-line">Talk To Our Team</a>
+      </div>
+      <div class="hero-trust"><span>Documentation-first</span><span>Infrastructure-led locations</span><span>Site visits available</span></div>
+    </div>
+
+    <!-- quick-pick panel: links to the three project pages -->
+    <div class="pick">
+      <h3>Find Your Opportunity</h3>
+      <p>Choose a project to see full details.</p>
+      <a href="coastal-crown (3).html" class="pick-item" style="--c:var(--teal)"><div class="pick-ic">🏖️</div><div><b>Coastal Crown</b><small>Beach-view plots · Aravi Beach, Raigad</small></div><span class="pick-arrow">→</span></a>
+      <a href="dighi-port-land (2).html" class="pick-item" style="--c:var(--blue)"><div class="pick-ic">🚢</div><div><b>Dighi Port Land</b><small>Port-led land · Shrivardhan, Raigad</small></div><span class="pick-arrow">→</span></a>
+      <a href="mumbai-3-0 (2).html" class="pick-item" style="--c:var(--green)"><div class="pick-ic">🌲</div><div><b>Mumbai 3.0</b><small>Nature-led sanctuary · Khopoli</small></div><span class="pick-arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STATS [EDITABLE: figures come from the project pages] ═══ -->
+<div class="container stats-wrap">
+  <div class="stats rv">
+    <div class="stat"><strong><span data-count="3">3</span></strong><span>Signature Projects</span></div>
+    <div class="stat"><strong><span data-count="140">140</span></strong><span>Beach-View Plots · Coastal Crown</span></div>
+    <div class="stat"><strong><span data-count="1200">1,200</span></strong><span>Acres Available · Dighi Port Land</span></div>
+    <div class="stat"><strong><span data-count="900">900</span></strong><span>Acre Sanctuary · Mumbai 3.0</span></div>
+  </div>
+</div>
+
+<!-- ═══ MARQUEE ═══ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Land Parcels</span><span>Villa Projects</span><span>Bungalow Communities</span><span>Second Homes</span><span>Coastal Apartments</span><span>Investment Properties</span>
+    <span>Mumbai</span><span>Pune</span><span>Nashik</span><span>Gujarat</span><span>Rajasthan</span>
+    <span>Land Parcels</span><span>Villa Projects</span><span>Bungalow Communities</span><span>Second Homes</span><span>Coastal Apartments</span><span>Investment Properties</span>
+    <span>Mumbai</span><span>Pune</span><span>Nashik</span><span>Gujarat</span><span>Rajasthan</span>
+  </div>
+</div>
+
+<!-- ═══ ABOUT [EDITABLE] ═══ -->
+<section id="about">
+  <div class="container about">
+    <div class="about-imgs rv">
+      <img class="a1" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=1000&auto=format&fit=crop" alt="Konkan landscape" loading="lazy"/>
+      <img class="a2" src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?q=80&w=800&auto=format&fit=crop" alt="Premium villa" loading="lazy"/>
+      <div class="about-badge"><b>3</b><span>Signature Projects</span></div>
+    </div>
+    <div class="about-text rv">
+      <span class="tag">About KMF</span>
+      <h2>Land With A Reason <em>To Grow</em></h2>
+      <p>KMF Strategic Ventures identifies land where infrastructure, tourism and nature are converging, then develops and markets it to investors, families and second-home buyers.</p>
+      <p>From a beach-view plotted development in Raigad, to land at the doorstep of a new port, to a forest-backed sanctuary on the Mumbai–Pune corridor, every opportunity is chosen for long-term value.</p>
+      <ul class="ticks">
+        <li>Infrastructure-led locations</li><li>Nature as a core asset</li>
+        <li>Documentation-first approach</li><li>Investor and family focus</li>
+      </ul>
+      <div style="margin-top:32px"><a href="#projects" class="btn btn-navy">View Projects</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROJECTS [EDITABLE: links go to the three project pages] ═══ -->
+<section id="projects" class="dark">
+  <div class="container">
+    <div class="head rv">
+      <span class="tag">Featured Projects</span>
+      <h2>Three Segments. One Strategy.</h2>
+      <p>Explore each opportunity in detail, from location and layout to pricing context and site visits.</p>
+      <div class="bar"></div>
+    </div>
+    <div class="proj-grid">
+
+      <article class="proj rv" style="--c:var(--teal)">
+        <div class="proj-img"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=900&auto=format&fit=crop" alt="Coastal Crown" loading="lazy"/><span class="proj-chip">Coastal Living</span></div>
+        <div class="proj-body">
+          <div class="proj-loc">📍 Aravi Beach, Kondvili · Shrivardhan, Raigad</div>
+          <h3>Coastal Crown</h3>
+          <p>A premium beach-view development between Diveagar and Shrivardhan, with panoramic Arabian Sea views.</p>
+          <div class="facts"><div><strong>100</strong><span>Acres</span></div><div><strong>140</strong><span>Plots</span></div><div><strong>₹1.2 Cr</strong><span>Per Plot</span></div></div>
+          <a href="coastal-crown (3).html" class="proj-btn">Explore Project <i>→</i></a>
+        </div>
+      </article>
+
+      <article class="proj rv" style="--c:var(--blue)">
+        <div class="proj-img"><img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=900&auto=format&fit=crop" alt="Dighi Port Land" loading="lazy"/><span class="proj-chip">Port-Led Land</span></div>
+        <div class="proj-body">
+          <div class="proj-loc">📍 Dighi · Taluka Shrivardhan, Raigad</div>
+          <h3>Dighi Port Land</h3>
+          <p>Land near the Dighi Port Industrial Area, which has received environmental clearance, with Adani Ports planning a ₹10,000 Cr development.</p>
+          <div class="facts"><div><strong>1,200</strong><span>Acres Available</span></div><div><strong>3,500</strong><span>Acres Acquirable</span></div><div><strong>₹10K Cr</strong><span>Port Investment</span></div></div>
+          <a href="dighi-port-land (2).html" class="proj-btn">Explore Project <i>→</i></a>
+        </div>
+      </article>
+
+      <article class="proj rv" style="--c:var(--green)">
+        <div class="proj-img"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=900&auto=format&fit=crop" alt="Mumbai 3.0, Khopoli" loading="lazy"/><span class="proj-chip">Nature Sanctuary</span></div>
+        <div class="proj-body">
+          <div class="proj-loc">📍 Khopoli · Mumbai–Pune Corridor</div>
+          <h3>Mumbai 3.0</h3>
+          <p>A sanctuary-scale landholding with waterfalls, a wellness retreat and plots, row houses and private hamlets.</p>
+          <div class="facts"><div><strong>900</strong><span>Acres</span></div><div><strong>2,000</strong><span>Acres Forest Buffer</span></div><div><strong>56</strong><span>Acres Phase 1</span></div></div>
+          <a href="mumbai-3-0 (2).html" class="proj-btn">Explore Project <i>→</i></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ EXPERTISE [EDITABLE] ═══ -->
+<section id="expertise" class="bg-sand">
+  <div class="container">
+    <div class="head rv">
+      <span class="tag">What We Do</span>
+      <h2>Our Real Estate Expertise</h2>
+      <p>From raw land to ready-to-build communities, across the Konkan coast and the Mumbai–Pune corridor.</p>
+      <div class="bar"></div>
+    </div>
+    <div class="exp-grid">
+      <div class="exp rv"><div class="exp-ic">🌍</div><div><h4>Land Parcels</h4><p>Large, well-located parcels in infrastructure-led and nature-rich corridors.</p></div></div>
+      <div class="exp rv"><div class="exp-ic">🏡</div><div><h4>Villa Projects</h4><p>Premium villa plots and clusters for custom coastal and forest homes.</p></div></div>
+      <div class="exp rv"><div class="exp-ic">🏘️</div><div><h4>Bungalow Communities</h4><p>Private gated communities crafted for peaceful luxury living.</p></div></div>
+      <div class="exp rv"><div class="exp-ic">🌴</div><div><h4>Second Homes</h4><p>Weekend homes and holiday villas within easy reach of Mumbai and Pune.</p></div></div>
+      <div class="exp rv"><div class="exp-ic">🏢</div><div><h4>Coastal Apartments</h4><p>Modern apartments surrounded by greenery and coastal serenity.</p></div></div>
+      <div class="exp rv"><div class="exp-ic">📈</div><div><h4>Investment Properties</h4><p>Land-led opportunities in emerging corridors with long-term potential.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ APPROACH [EDITABLE] ═══ -->
+<section id="approach" class="dark-ink">
+  <div class="container">
+    <div class="head rv">
+      <span class="tag">Our Approach</span>
+      <h2>From Acquisition To Allotment</h2>
+      <p>A disciplined cycle that takes land from identification to a documented, development-ready investment.</p>
+      <div class="bar"></div>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="step-n">1</div><h4>Land Acquisition</h4><p>Sourcing large, well-located parcels in infrastructure-led corridors.</p></div>
+      <div class="step rv"><div class="step-n">2</div><h4>Documentation</h4><p>Layout planning, NA conversion, legal and administrative groundwork.</p></div>
+      <div class="step rv"><div class="step-n">3</div><h4>Development &amp; Plotting</h4><p>Boundary walls, plot demarcation, internal roads and infrastructure.</p></div>
+      <div class="step rv"><div class="step-n">4</div><h4>Marketing &amp; Sales</h4><p>Reaching high-end buyers and investors across India's key metro markets.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHY KMF [EDITABLE] ═══ -->
+<section id="why">
+  <div class="container">
+    <div class="head rv">
+      <span class="tag">Why KMF</span>
+      <h2>Built On Three Convictions</h2>
+      <p>Every project we take on is tested against the same questions.</p>
+      <div class="bar"></div>
+    </div>
+    <div class="why-grid">
+      <div class="why rv" style="--c:var(--blue)"><div class="why-ic">🏗️</div><h3>Infrastructure-Led</h3><p>We favour corridors where ports, rail, expressways and airports are already reshaping demand.</p></div>
+      <div class="why rv" style="--c:var(--green)"><div class="why-ic">🌿</div><h3>Nature As An Asset</h3><p>Beaches, forests and waterways are finite. We treat authentic natural setting as a core part of value.</p></div>
+      <div class="why rv" style="--c:var(--gold)"><div class="why-ic">📄</div><h3>Documentation First</h3><p>Layouts, conversions and legal groundwork are planned up front so buyers and their advisors can proceed with clarity.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT [EDITABLE: details] ═══ -->
+<section id="contact" class="dark">
+  <div class="container">
+    <div class="head rv">
+      <span class="tag">Contact</span>
+      <h2>Let's Find Your Next Asset</h2>
+      <p>Speak directly with our Managing Director or send an enquiry. We'll share availability, project details and site-visit options.</p>
+      <div class="bar"></div>
+    </div>
+    <div class="contact">
+      <div class="md rv">
+        <div class="md-av">KM</div>
+        <h3>Kushal Mehta</h3>
+        <span class="role">Managing Director</span>
+        <div class="md-row"><i>📞</i><div><small>Call / WhatsApp</small><a href="tel:+917875273196">+91 78752 73196</a></div></div>
+        <div class="md-row"><i>✉️</i><div><small>Email</small><a href="mailto:kushal@kmfstrategicventures.com">kushal@kmfstrategicventures.com</a></div></div>
+        <div class="md-row"><i>📍</i><div><small>Office</small><span>Vasant Vastu, Ground Floor, Near Atithi Veg Restaurant, Maharshi Nagar, Pune – 411 037</span></div></div>
+        <div class="md-btns">
+          <a href="tel:+917875273196" class="btn btn-gold">📞 Call Now</a>
+          <a href="https://wa.me/917875273196" target="_blank" rel="noopener" class="btn btn-wa">💬 WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="form rv">
+        <h3>Send Us An Enquiry</h3>
+        <p>We'll respond as soon as we can.</p>
+        <form id="leadForm" data-lead-form data-project="KMF Home">
+          <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"/>
+          <div class="fg"><input type="text" name="name" autocomplete="name" placeholder="Full Name *" required/></div>
+          <div class="fg"><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="Mobile Number *" required/></div>
+          <div class="fg"><input type="email" name="email" autocomplete="email" placeholder="Email Address (optional)"/></div>
+          <div class="fg">
+            <select name="interest">
+              <option>Coastal Crown (Raigad)</option>
+              <option>Dighi Port Land</option>
+              <option>Mumbai 3.0 (Khopoli)</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="fg"><textarea name="message" rows="3" placeholder="Message (optional)"></textarea></div>
+          <button type="submit" class="btn btn-gold">SEND ENQUIRY →</button>
+        </form>
+        <small>By submitting, you agree to be contacted by our team. Enquiry details are processed by FormSubmit to deliver your message.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA BAND ═══ -->
+<div class="cta">
+  <div class="container">
+    <h2>Ready To Own Your Piece Of The Corridor?</h2>
+    <p>Book a site visit and see the opportunity first-hand with our team.</p>
+    <div class="btns">
+      <a href="tel:+917875273196" class="btn btn-navy">📞 Call Now</a>
+      <a href="https://wa.me/917875273196" target="_blank" rel="noopener" class="btn btn-wa">💬 WhatsApp Us</a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ FOOTER [EDITABLE] ═══ -->
+<footer>
+  <div class="container">
+    <div class="f-grid">
+      <div>
+        <a href="#home" class="logo" aria-label="KMF Strategic Ventures"><img src="/kmf-logo-gold-tagline.png" alt="KMF Strategic Ventures: Strategic Assets. Sustainable Value." class="logo-img logo-img-f"/></a>
+        <p class="f-about">Premium land and residential developments across Raigad, Konkan and the Mumbai–Pune corridor.</p>
+      </div>
+      <div class="f-col"><h5>Projects</h5><ul>
+        <li><a href="coastal-crown (3).html">Coastal Crown</a></li>
+        <li><a href="dighi-port-land (2).html">Dighi Port Land</a></li>
+        <li><a href="mumbai-3-0 (2).html">Mumbai 3.0</a></li>
+      </ul></div>
+      <div class="f-col"><h5>Company</h5><ul>
+        <li><a href="#about">About</a></li><li><a href="#expertise">Expertise</a></li>
+        <li><a href="#approach">Approach</a></li><li><a href="#contact">Contact</a></li>
+      </ul></div>
+      <div class="f-col"><h5>Contact</h5><ul>
+        <li>Kushal Mehta<br><span style="color:var(--gold-lt);font-size:12px;letter-spacing:1.5px;text-transform:uppercase">Managing Director</span></li>
+        <li><a href="tel:+917875273196">+91 78752 73196</a></li>
+        <li><a href="mailto:kushal@kmfstrategicventures.com">kushal@kmfstrategicventures.com</a></li>
+        <li>Vasant Vastu, Ground Floor, Near Atithi Veg Restaurant, Maharshi Nagar, Pune – 411 037</li>
+      </ul></div>
+    </div>
+    <p class="f-disc">Disclaimer: The information on this website is for general informational purposes only and does not constitute an offer, contract or guarantee of returns. Project details, pricing, availability and projections are indicative and subject to change without notice. References to third-party projects, government announcements and market statistics are based on publicly reported or project-research information. Images are for representational purposes only. Prospective buyers should conduct independent due diligence, including title and approvals verification, and consult legal and financial advisors before any investment decision.</p>
+    <div class="f-bot"><span>© 2026 KMF Strategic Ventures. All Rights Reserved.</span><span>Strategic Assets. Sustainable Value.</span></div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS [EDITABLE: number] -->
+<div class="floating">
+  <a href="https://wa.me/917875273196" class="fb fb-wa" target="_blank" rel="noopener"><span class="tip">WhatsApp Us</span>💬</a>
+  <a href="tel:+917875273196" class="fb fb-call"><span class="tip">Call Now</span>📞</a>
+</div>
+<div class="mbar"><a href="tel:+917875273196">📞 Call Now</a><a href="https://wa.me/917875273196" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+
+<script>
+  const navbar = document.getElementById('navbar');
+  const onScroll = () => navbar.classList.toggle('scrolled', scrollY > 30);
+  addEventListener('scroll', onScroll); onScroll();
+
+  const links = document.getElementById('navLinks');
+  document.getElementById('burger').addEventListener('click', () => links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+    const id = a.getAttribute('href');
+    const t = id.length > 1 && document.querySelector(id);
+    if (t) { e.preventDefault(); t.scrollIntoView({behavior:'smooth', block:'start'}); }
+  }));
+
+  /* scroll reveal */
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), {threshold: .12});
+  document.querySelectorAll('.rv').forEach((el, i) => {
+    el.style.transitionDelay = (i % 3) * 90 + 'ms';
+    io.observe(el);
+  });
+
+  /* animated counters */
+  const co = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target, end = +el.dataset.count, dur = 1400, t0 = performance.now();
+    const tick = t => {
+      const p = Math.min((t - t0) / dur, 1), v = Math.round(end * (1 - Math.pow(1 - p, 3)));
+      el.textContent = v.toLocaleString('en-IN');
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+    co.unobserve(el);
+  }), {threshold: .6});
+  document.querySelectorAll('[data-count]').forEach(el => co.observe(el));
+</script>
+<script src="lead.js" defer></script>
+</body>
+</html>
