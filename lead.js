@@ -1,4 +1,4 @@
-const leadEndpoint = 'https://formsubmit.co/ajax/samirshaikhofficial03@gmail.com';
+const leadEndpoint = 'https://formsubmit.co/ajax/kushal@kmfstrategicventures.com';
 
 document.querySelectorAll('form[data-lead-form]').forEach(form => {
   const submitButton = form.querySelector('[type="submit"]');
